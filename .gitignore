@@ -1,0 +1,12 @@
+.godot/
+.mono/
+bin/
+obj/
+*.bak
+*.tmp
+# Personal data: saves and Box databases never belong in the repository
+*.sav
+*.dsv
+*.sqlite
+*.sqlite-*
+StrykerOutput/

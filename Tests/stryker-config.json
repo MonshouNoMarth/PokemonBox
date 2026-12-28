@@ -1,0 +1,8 @@
+{
+  "stryker-config": {
+    "project": "PokemonBox.csproj",
+    "mutate": ["**/SaveService.cs", "**/BoxDatabase.cs"],
+    "coverage-analysis": "perTest",
+    "reporters": ["html", "json", "cleartext"]
+  }
+}
